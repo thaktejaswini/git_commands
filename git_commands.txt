@@ -1,0 +1,9 @@
+1.git clone url- to bring GitHub code in our local
+2.cd folder name-we need to go directory location where our project is there
+3.git init-to initialize empty repository in our local to perform git operation or git commands
+4. git status-to see created new files or modify files 
+5.git add .-this command used for adding all files [ or ] git add file location it will add single file
+6.git commit -m "message"
+7.git push
+
+
